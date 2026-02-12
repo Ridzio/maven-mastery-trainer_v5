@@ -1,0 +1,5 @@
+{
+  "name": "Maven Mastery Trainer",
+  "description": "An interactive guide and trainer for learning Apache Maven, covering archetypes, dependencies, build lifecycles, and a practical JavaFX project workshop.",
+  "requestFramePermissions": []
+}
